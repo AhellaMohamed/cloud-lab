@@ -6,7 +6,7 @@ class TestApp(unittest.TestCase):
     def test_greet(self):
         self.assertEqual(
             greet("Students"),
-            "Wrong message"
+            "Hello, Students! Welcome to our Cloud Lab."
         )
 
 if __name__ == "__main__":
